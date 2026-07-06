@@ -1,0 +1,134 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infirmier à Domicile & Garde-Malade | ممرض منزلي ومرافق للمرضى</title>
+    
+    <!-- تحسين محركات البحث SEO -->
+    <meta name="description" content="خدمات التمريض المنزلي ومرافقة كبار السن والمرضى في ولايتي الشلف وعين الدفلى. رعاية صحية احترافية متوفرة 7/7 أيام. اتصل الآن 0797814088">
+    <meta name="keywords" content="Infirmier à domicile Chlef, Infirmier à domicile Aïn Defla, Garde malade Chlef, ممرض منزلي الشلف, ممرض منزلي عين الدفلى, soins à domicile, soins infirmiers DZ">
+    
+    <!-- Favicon (أيقونة الموقع) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232563eb'%3E%3Cpath d='M19 10.5h-5.5V5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v5.5H5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5h5.5V19c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-5.5H19c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5z'/%3E%3C/svg%3E">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        medicalBlue: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                        },
+                        medicalGreen: {
+                            50: '#f0fdf4',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                        }
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts (Cairo & Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Cairo', 'Inter', sans-serif;
+        }
+        .lang-fr [data-lang="ar"] { display: none !important; }
+        .lang-ar [data-lang="fr"] { display: none !important; }
+    </style>
+</head>
+<body class="lang-ar bg-slate-50 text-slate-800 transition-colors duration-200">
+
+    <!-- رأس الموقع (Navbar) -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            
+            <!-- الشعار الاحترافي (Logo) -->
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="relative flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-tr from-medicalBlue-600 to-medicalGreen-500 shadow-md shadow-blue-200">
+                    <i class="fa-solid fa-user-nurse text-white text-2xl"></i>
+                    <span class="absolute -top-1 -right-1 flex h-3.5 w-3.5">
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-medicalGreen-500 opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-medicalGreen-500 border-2 border-white"></span>
+                    </span>
+                </div>
+                <div>
+                    <h1 class="text-lg font-bold leading-tight text-medicalBlue-900 tracking-tight" data-lang="ar">رعاية وتمريض</h1>
+                    <h1 class="text-lg font-bold leading-tight text-medicalBlue-900 tracking-tight" data-lang="fr">Soins & Garde</h1>
+                    <p class="text-xs text-medicalGreen-600 font-semibold" data-lang="ar">خدمات طبية منزلية</p>
+                    <p class="text-xs text-medicalGreen-600 font-semibold" data-lang="fr">Soins à Domicile</p>
+                </div>
+            </a>
+
+            <!-- القائمة السريعة للاتصال واللغة -->
+            <div class="flex items-center gap-3">
+                <!-- زر تبديل اللغة -->
+                <button onclick="toggleLanguage()" class="flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-slate-200 bg-slate-50 hover:bg-slate-100 text-sm font-semibold text-slate-700 transition">
+                    <i class="fa-solid fa-globe text-medicalBlue-600"></i>
+                    <span data-lang="ar">Français</span>
+                    <span data-lang="fr">العربية</span>
+                </button>
+
+                <!-- زر اتصل الآن السريع -->
+                <a href="tel:0797814088" class="hidden sm:flex items-center gap-2 bg-medicalBlue-600 hover:bg-medicalBlue-700 text-white px-5 py-2 rounded-full font-bold shadow-md shadow-blue-100 transition">
+                    <i class="fa-solid fa-phone-flip animate-bounce"></i>
+                    <span>0797814088</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي (Hero Section) -->
+    <section class="relative bg-gradient-to-b from-blue-50/70 via-white to-slate-50 overflow-hidden py-12 lg:py-20">
+        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-gradient-to-tr from-blue-200/20 to-emerald-200/20 rounded-full blur-3xl -z-10"></div>
+        
+        <div class="container mx-auto px-4 grid lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- نصوص الواجهة -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-right" data-dir-change="rtl-ltr">
+                <div class="inline-flex items-center gap-2 bg-medicalGreen-55 text-medicalGreen-700 bg-emerald-50 px-4 py-1.5 rounded-full text-sm font-bold border border-emerald-100">
+                    <span class="flex h-2 w-2 rounded-full bg-medicalGreen-500"></span>
+                    <span data-lang="ar">متوفر 7 أيام في الأسبوع</span>
+                    <span data-lang="fr">Disponible 7j/7</span>
+                </div>
+
+                <h2 class="text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight">
+                    <span class="block text-medicalBlue-600" data-lang="ar">صحتكم أولويتنا</span>
+                    <span class="block text-medicalBlue-600" data-lang="fr">Votre santé, notre priorité</span>
+                    <span class="text-slate-800 text-3xl lg:text-4xl block mt-2 font-bold" data-lang="ar">التمريض المنزلي ومرافقة المرضى وكبار السن</span>
+                    <span class="text-slate-800 text-3xl lg:text-4xl block mt-2 font-bold" data-lang="fr">Soins Infirmiers à Domicile & Garde-Malade</span>
+                </h2>
+
+                <p class="text-slate-600 text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed" data-lang="ar">
+                    نوفر لكم رعاية طبية احترافية وشخصية في راحة منزلكم ببلديات ولايتي الشلف وعين الدفلى على أيدي ممرض مؤهل وخبير يضمن سلامتكم وراحتكم.
+                </p>
+                <p class="text-slate-600 text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed" data-lang="fr">
+                    Nous vous offrons des soins infirmiers professionnels et un accompagnement chaleureux directement chez vous, sur l'ensemble des communes des wilayas de Chlef et Aïn Defla.
+                </p>
+
+                <!-- أزرار الإجراء السريع -->
+                <div class="flex flex
+
+```
